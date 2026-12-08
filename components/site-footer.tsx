@@ -20,7 +20,7 @@ export function SiteFooter() {
         <div className="flex flex-col gap-3">
           <p className="text-xs font-semibold tracking-wider text-ink-foreground/50">ZONAS</p>
           <p className="text-sm leading-relaxed text-ink-foreground/80">
-            {zonas.caba}. GBA Zona Sur: {zonas.gba.join(', ')}.
+            {[...zonas.zonaSur, ...zonas.zonaNorte].join(', ')}
           </p>
         </div>
         <div className="flex flex-col gap-3">

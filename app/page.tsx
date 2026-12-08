@@ -20,7 +20,7 @@ const jsonLd = {
       telephone: contact.presupuesto1.tel,
       email: contact.email,
       image: '/images/hero-diagnostico.webp',
-      areaServed: ['Ciudad Autónoma de Buenos Aires', ...zonas.gba],
+      areaServed: ['Ciudad Autónoma de Buenos Aires', ...zonas.caba, ...zonas.zonaSur, ...zonas.zonaNorte],
       address: { '@type': 'PostalAddress', addressRegion: 'Buenos Aires', addressCountry: 'AR' },
       founder: [
         { '@type': 'Person', name: 'Miguel Ángel Oroño', jobTitle: 'Gasista Matriculado 1ª Categoría · Maestro Mayor de Obras' },

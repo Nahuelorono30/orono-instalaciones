@@ -19,8 +19,24 @@ export const navLinks = [
 ] as const
 
 export const zonas = {
-  caba: 'CABA — todos los barrios',
-  gba: [
+  caba: [
+    'Palermo',
+    'Belgrano',
+    'Recoleta',
+    'Caballito',
+    'Almagro',
+    'Villa Urquiza',
+    'Villa Devoto',
+    'Flores',
+    'Nuñez',
+    'Colegiales',
+    'Villa Crespo',
+    'San Telmo',
+    'Puerto Madero',
+    'Boedo',
+    'Barrio Norte y toda CABA',
+  ],
+  zonaSur: [
     'Berazategui',
     'Quilmes',
     'Florencio Varela',
@@ -28,7 +44,30 @@ export const zonas = {
     'Lanús',
     'Lomas de Zamora',
     'Almirante Brown',
+    'Esteban Echeverría',
     'La Plata y alrededores',
+  ],
+  zonaNorte: [
+    'Vicente López',
+    'Olivos',
+    'Florida',
+    'Munro',
+    'San Isidro',
+    'Martínez',
+    'Acassuso',
+    'Boulogne',
+    'San Fernando',
+    'Tigre',
+    'Nordelta',
+    'General Pacheco',
+    'Don Torcuato',
+    'San Martín',
+    'Villa Ballester',
+    'Pilar',
+    'Escobar',
+    'Malvinas Argentinas',
+    'José C. Paz',
+    'San Miguel',
   ],
 }
 

@@ -15,21 +15,51 @@ export function CoberturaFaq() {
             llegamos.
           </p>
 
-          <div className="flex flex-col gap-4 rounded-3xl border border-border bg-card p-6">
-            <div className="flex items-center gap-3">
-              <MapPin className="size-5 text-primary" aria-hidden="true" />
-              <h3 className="font-heading text-lg font-bold text-foreground">{zonas.caba}</h3>
-            </div>
-            <div className="flex flex-col gap-3 border-t border-border pt-4">
-              <div className="flex items-center gap-3">
-                <MapPin className="size-5 text-trust" aria-hidden="true" />
-                <h3 className="font-heading text-lg font-bold text-foreground">Gran Buenos Aires · Zona Sur</h3>
+          <div className="flex flex-col gap-5 rounded-3xl border border-border bg-card p-6">
+            <div className="flex flex-col gap-2.5">
+              <div className="flex items-center gap-2.5">
+                <MapPin className="size-5 text-primary" aria-hidden="true" />
+                <h3 className="font-heading text-lg font-bold text-foreground">CABA (Todos los barrios)</h3>
               </div>
-              <ul className="flex flex-wrap gap-2">
-                {zonas.gba.map((z) => (
+              <ul className="flex flex-wrap gap-1.5">
+                {zonas.caba.map((z) => (
                   <li
                     key={z}
-                    className="rounded-full border border-border bg-background px-3 py-1.5 text-sm font-medium text-foreground"
+                    className="rounded-full border border-border bg-background px-2.5 py-1 text-xs font-medium text-foreground"
+                  >
+                    {z}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="flex flex-col gap-2.5 border-t border-border pt-4">
+              <div className="flex items-center gap-2.5">
+                <MapPin className="size-5 text-trust" aria-hidden="true" />
+                <h3 className="font-heading text-lg font-bold text-foreground">GBA · Zona Sur</h3>
+              </div>
+              <ul className="flex flex-wrap gap-1.5">
+                {zonas.zonaSur.map((z) => (
+                  <li
+                    key={z}
+                    className="rounded-full border border-border bg-background px-2.5 py-1 text-xs font-medium text-foreground"
+                  >
+                    {z}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="flex flex-col gap-2.5 border-t border-border pt-4">
+              <div className="flex items-center gap-2.5">
+                <MapPin className="size-5 text-primary" aria-hidden="true" />
+                <h3 className="font-heading text-lg font-bold text-foreground">GBA · Zona Norte</h3>
+              </div>
+              <ul className="flex flex-wrap gap-1.5">
+                {zonas.zonaNorte.map((z) => (
+                  <li
+                    key={z}
+                    className="rounded-full border border-border bg-background px-2.5 py-1 text-xs font-medium text-foreground"
                   >
                     {z}
                   </li>
@@ -39,26 +69,23 @@ export function CoberturaFaq() {
           </div>
         </div>
 
-        <div id="faq" className="flex flex-col gap-6 lg:col-span-7">
+        <div id="preguntas" className="flex flex-col gap-6 lg:col-span-7">
           <p className="text-sm font-semibold tracking-wider text-primary">PREGUNTAS FRECUENTES</p>
-          <h2 className="text-balance text-3xl font-bold text-foreground sm:text-4xl">Lo que más nos consultan</h2>
+          <h2 className="text-balance text-3xl font-bold text-foreground sm:text-4xl">
+            Dudas habituales antes de llamarnos
+          </h2>
 
-          <div className="flex flex-col gap-3">
-            {faqs.map((f, i) => (
-              <details
-                key={f.q}
-                name="faq"
-                open={i === 0}
-                className="group rounded-2xl border border-border bg-card open:border-primary/30 open:shadow-sm"
-              >
-                <summary className="flex cursor-pointer list-none items-start justify-between gap-4 p-5 font-heading text-base font-bold text-foreground marker:hidden sm:text-lg [&::-webkit-details-marker]:hidden">
-                  <h3>{f.q}</h3>
+          <div className="flex flex-col divide-y divide-border rounded-3xl border border-border bg-card px-6">
+            {faqs.map((item) => (
+              <details key={item.q} className="group py-5">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-heading text-base font-bold text-foreground sm:text-lg [&::-webkit-details-marker]:hidden">
+                  <span>{item.q}</span>
                   <ChevronDown
-                    className="mt-1 size-5 shrink-0 text-muted-foreground transition-transform group-open:rotate-180 group-open:text-primary"
+                    className="size-5 shrink-0 text-muted-foreground transition-transform duration-200 group-open:rotate-180"
                     aria-hidden="true"
                   />
                 </summary>
-                <p className="px-5 pb-5 leading-relaxed text-muted-foreground">{f.a}</p>
+                <p className="mt-3 leading-relaxed text-muted-foreground">{item.a}</p>
               </details>
             ))}
           </div>

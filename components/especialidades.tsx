@@ -3,13 +3,13 @@ import { ArrowUpRight, Droplets, Flame, Hammer, Ruler } from 'lucide-react'
 import { contact, waLink } from '@/lib/site'
 
 const services = [
-  {
+    {
     icon: Flame,
     image: '/images/servicio-gas-termotanque.webp',
     alt: 'Termotanque a gas recién instalado con cañería y llave de paso',
     title: 'Gasista Matriculado (1ª Categoría)',
     description:
-      'Instalaciones nuevas y reformas, cortes de suministro, rehabilitación de medidores MetroGAS, estufas, cocinas, termotanques y pruebas reglamentarias.',
+      'Confección y presentación de planos reglamentarios de gas, instalaciones nuevas y reformas, cortes de suministro, rehabilitación de medidores MetroGAS, estufas, cocinas, termotanques y pruebas de hermeticidad.',
   },
   {
     icon: Droplets,
