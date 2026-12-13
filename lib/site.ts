@@ -78,7 +78,7 @@ export const faqs = [
   },
   {
     q: '¿Cómo detectan una pérdida de gas o agua sin romper toda la casa?',
-    a: 'Para gas usamos un detector electrónico ZL-73B de cuello flexible que recorre cañerías, llaves y artefactos, y confirmamos con prueba de hermeticidad por columna de agua. Para desagües y cloacas usamos una cámara endoscópica con monitor que entra por la cañería y nos muestra el punto exacto. Así abrimos solo donde hace falta.',
+    a: 'Para gas usamos un detector electrónico ZL-73B de cuello flexible que recorre cañerías, llaves y artefactos, y confirmamos con prueba de hermeticidad. Para desagües y cloacas usamos una cámara endoscópica con monitor que entra por la cañería y nos muestra el punto exacto. Así abrimos solo donde hace falta.',
   },
   {
     q: '¿Realizan planos municipales y regularizaciones de obra en CABA y Provincia?',

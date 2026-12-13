@@ -14,12 +14,13 @@ const jsonLd = {
   '@graph': [
     {
       '@type': ['HomeAndConstructionBusiness', 'Plumber'],
+      url: 'https://plomerogasistaba.com.ar',
       name: 'Equipo Oroño — Obras, Gas Matriculado e Instalaciones Sanitarias',
       description:
         'Gasista matriculado MetroGAS 1ª categoría y Maestros Mayores de Obras CPIC. Detección de fugas sin romper y videoinspección de cañerías.',
-      telephone: contact.presupuesto1.tel,
+      telephone: '+5491133964609',
       email: contact.email,
-      image: '/images/hero-diagnostico.webp',
+      image: 'https://plomerogasistaba.com.ar/images/hero-diagnostico.webp',
       areaServed: ['Ciudad Autónoma de Buenos Aires', ...zonas.caba, ...zonas.zonaSur, ...zonas.zonaNorte],
       address: { '@type': 'PostalAddress', addressRegion: 'Buenos Aires', addressCountry: 'AR' },
       founder: [

@@ -4,7 +4,7 @@ import { contact, waLink } from '@/lib/site'
 
 const badges = [
   { icon: Flame, label: 'Matrícula MetroGAS 1ª Cat.' },
-  { icon: ShieldCheck, label: 'Matrícula CPIC CABA y GBA' },
+  { icon: ShieldCheck, label: 'Matrícula CPIC CABA' },
   { icon: FileCheck2, label: 'Presupuesto cerrado antes de empezar' },
 ]
 
